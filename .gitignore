@@ -1,29 +1,36 @@
-# Dependencies
-node_modules/
+# =================================================
+# Secrets / Keys (CRITICAL)
+# =================================================
+.sui/
+*.key
+*.mnemonic
+.env
+.env.*
 
-# OS generated files
-.DS_Store
-Thumbs.db
-
-# Node
+# =================================================
+# Node / Frontend
+# =================================================
 node_modules/
 dist/
+.next/
+out/
+
+# =================================================
+# Move / Rust build artifacts
+# =================================================
+target/
 build/
+.bytecode_cache/
 
-# Vite
-.vite/
-
-# OS
+# =================================================
+# OS / Editor
+# =================================================
 .DS_Store
+Thumbs.db
+.vscode/
+.idea/
 
+# =================================================
 # Logs
-npm-debug.log*
-yarn-debug.log*
-yarn-error.log*
-
-
-# Sui binaries / Large files
-**/*sui-debug
-**/*sui-node
-**/*sui-cli.tgz
-**/*sui-tool
+# =================================================
+*.log
